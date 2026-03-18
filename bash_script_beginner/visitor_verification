@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+read user_age
+
+if [[ $user_age -gt 17 ]]; then
+echo "Welcome to the hotel"
+else
+echo "Access Denied!"
+fi

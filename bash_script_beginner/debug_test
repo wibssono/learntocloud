@@ -1,0 +1,6 @@
+set -e
+#!/usr/bin/env bash
+
+user=$(user_name)
+echo "The exit code: $?"
+echo "Script finished."

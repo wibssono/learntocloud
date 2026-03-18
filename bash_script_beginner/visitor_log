@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+read visitor
+echo -e "\nNew Visitor: $visitor" >> log.txt

@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+echo "Enter your username."
+read username
+
+if [[ "$username" == "admin" ]]; then
+	echo "Full Access Granted"
+else
+	echo "Guest Access Granted"
+fi
+
+for i in {1..3}
+do
+	time=$(date)
+	echo "Boot sequence $i initialized by $username at $time" >> access.log
+done
+echo -e "" >> access.log
